@@ -11,6 +11,7 @@ import Login from "./pages/Login";
 import StudentDashboard from "./pages/StudentDashboard";
 import StudentLayout from "./layouts/StudentLayout";
 import AdminDashboard from "./pages/AdminDashboard";
+import AdminLayout from "./layouts/AdminLayout";
 
 import "./App.css";
 
@@ -21,11 +22,14 @@ function App() {
     <BrowserRouter>
 
       <Routes>
-        <Route
-          path="/admin/dashboard"
-          element={<AdminDashboard />}
-        />
+        <Route path="/admin" element={<AdminLayout />}>
 
+          <Route
+            path="dashboard"
+            element={<AdminDashboard />}
+          />
+
+        </Route>
         <Route path="/" element={<Login />} />
 
         <Route path="/student" element={<StudentLayout />}>
