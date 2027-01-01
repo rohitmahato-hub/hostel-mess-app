@@ -4,6 +4,7 @@ import {
   Route
 } from "react-router-dom";
 
+import Feedback from "./pages/Feedback";
 import MessMenu from "./pages/MessMenu";
 import Login from "./pages/Login";
 import StudentDashboard from "./pages/StudentDashboard";
@@ -22,6 +23,7 @@ function App() {
         <Route path="/" element={<Login />} />
 
         <Route path="/student" element={<StudentLayout />}>
+        <Route path="feedback" element={<Feedback />} />
         <Route path="menu" element={<MessMenu />} />
 
           <Route
