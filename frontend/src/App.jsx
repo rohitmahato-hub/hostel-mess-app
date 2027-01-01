@@ -10,6 +10,7 @@ import MessMenu from "./pages/MessMenu";
 import Login from "./pages/Login";
 import StudentDashboard from "./pages/StudentDashboard";
 import StudentLayout from "./layouts/StudentLayout";
+import AdminDashboard from "./pages/AdminDashboard";
 
 import "./App.css";
 
@@ -20,6 +21,10 @@ function App() {
     <BrowserRouter>
 
       <Routes>
+        <Route
+          path="/admin/dashboard"
+          element={<AdminDashboard />}
+        />
 
         <Route path="/" element={<Login />} />
 

@@ -745,3 +745,65 @@
 .complaint-submit-btn:hover {
   background: #15803d;
 }
+
+/* Complaint History */
+
+.complaint-history {
+  margin-top: 35px;
+}
+
+.complaint-history h2 {
+  color: var(--primary);
+  margin-bottom: 20px;
+}
+
+.history-card {
+  background: var(--surface);
+  padding: 22px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  margin-bottom: 15px;
+}
+
+.history-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 12px;
+}
+
+.history-card h3 {
+  color: var(--primary);
+}
+
+.history-card p {
+  color: var(--text-secondary);
+  margin-bottom: 12px;
+}
+
+.history-card small {
+  color: var(--text-secondary);
+}
+
+.status {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status.pending {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.status.in-progress {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.status.resolved {
+  background: #dcfce7;
+  color: #15803d;
+}
