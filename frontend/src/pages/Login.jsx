@@ -17,27 +17,27 @@ function Login() {
 
   function handleLogin(event) {
 
-  event.preventDefault();
+    event.preventDefault();
 
-  setError("");
+    setError("");
 
-  if (!email.trim() || !password.trim()) {
-    setError("Please fill in all fields.");
-    return;
+    if (!email.trim() || !password.trim()) {
+        setError("Please fill in all fields.");
+        return;
+    }
+
+    if (password.length < 6) {
+        setError("Password must contain at least 6 characters.");
+        return;
+    }
+
+    if (role === "student") {
+        navigate("/student/dashboard");
+    } else {
+        navigate("/admin/dashboard");
+    }
+
   }
-
-  if (password.length < 6) {
-    setError("Password must contain at least 6 characters.");
-    return;
-  }
-
-  if (role === "student") {
-    navigate("/student/dashboard");
-  } else {
-    setError("Admin dashboard is not ready yet.");
-  }
-
-}
 
   return (
 

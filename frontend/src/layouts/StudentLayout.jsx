@@ -1,4 +1,4 @@
-import { NavLink, Outlet } from "react-router-dom";
+import { NavLink, Outlet, useNavigate } from "react-router-dom";
 import {
   LayoutDashboard,
   Utensils,
@@ -8,6 +8,7 @@ import {
 } from "lucide-react";
 
 function StudentLayout() {
+    const navigate = useNavigate();
 
   return (
     <div className="student-layout">
@@ -44,7 +45,10 @@ function StudentLayout() {
 
         </nav>
 
-        <button className="logout-btn">
+        <button
+          className="logout-btn"
+          onClick={() => navigate("/")}
+        >
           <LogOut size={18} />
           Logout
         </button>

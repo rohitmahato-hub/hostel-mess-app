@@ -9,6 +9,29 @@ function Complaints() {
 
   const [error, setError] = useState("");
   const [success, setSuccess] = useState("");
+  const [complaints, setComplaints] = useState([
+    {
+        id: 1,
+        category: "Food Quality",
+        description: "Food was not fresh.",
+        anonymous: false,
+        status: "Pending"
+    },
+    {
+        id: 2,
+        category: "Hygiene",
+        description: "Dining area needs cleaning.",
+        anonymous: true,
+        status: "In Progress"
+    },
+    {
+        id: 3,
+        category: "Food Quantity",
+        description: "Insufficient food quantity.",
+        anonymous: false,
+        status: "Resolved"
+    }
+    ]);
 
   function handleSubmit(event) {
 
@@ -23,10 +46,17 @@ function Complaints() {
     }
 
     const complaintData = {
-      category,
-      description,
-      anonymous
+        id: Date.now(),
+        category,
+        description,
+        anonymous,
+        status: "Pending"
     };
+
+    setComplaints((previousComplaints) => [
+    complaintData,
+    ...previousComplaints
+    ]);
 
     console.log("Complaint submitted:", complaintData);
 
@@ -164,6 +194,35 @@ function Complaints() {
         </form>
 
       </div>
+       <div className="complaint-history">
+
+        <h2>My Complaint History</h2>
+
+        {complaints.map((item) => (
+
+            <div className="history-card" key={item.id}>
+
+            <div className="history-top">
+
+                <h3>{item.category}</h3>
+
+                <span className={`status ${item.status.toLowerCase().replace(" ", "-")}`}>
+                {item.status}
+                </span>
+
+            </div>
+
+            <p>{item.description}</p>
+
+            <small>
+                {item.anonymous ? "Anonymous Complaint" : "Identified Complaint"}
+            </small>
+
+            </div>
+
+        ))}
+
+        </div>
 
     </div>
 
