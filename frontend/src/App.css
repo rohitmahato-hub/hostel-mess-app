@@ -1233,3 +1233,146 @@
     flex-direction: column;
   }
 }
+
+/* ADMIN COMPLAINT MANAGEMENT */
+
+.admin-complaints-page {
+  width: 100%;
+}
+
+.complaint-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 30px;
+}
+
+.complaint-stat-card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 22px;
+}
+
+.complaint-stat-card svg {
+  color: var(--secondary);
+  width: 25px;
+  height: 25px;
+}
+
+.complaint-stat-card h2 {
+  color: var(--primary);
+  margin: 12px 0 5px;
+}
+
+.complaint-stat-card p {
+  color: var(--text-secondary);
+}
+
+.complaint-controls {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.complaint-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0 14px;
+}
+
+.complaint-search input {
+  width: 100%;
+  padding: 14px 0;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+.complaint-controls select,
+.complaint-update select {
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: white;
+}
+
+.admin-complaint-list h2 {
+  color: var(--primary);
+  margin-bottom: 20px;
+}
+
+.admin-complaint-card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px;
+  margin-bottom: 16px;
+}
+
+.admin-complaint-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.admin-complaint-top h3 {
+  color: var(--primary);
+  margin-bottom: 6px;
+}
+
+.admin-complaint-top div span {
+  color: var(--text-secondary);
+  font-size: 13px;
+}
+
+.admin-complaint-card > p {
+  color: var(--text-secondary);
+  margin-bottom: 20px;
+}
+
+.complaint-update {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.complaint-update label {
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.no-complaints {
+  background: white;
+  padding: 25px;
+  border-radius: var(--radius);
+  color: var(--text-secondary);
+}
+
+@media (max-width: 900px) {
+  .complaint-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+  .complaint-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .complaint-controls {
+    flex-direction: column;
+  }
+
+  .admin-complaint-top {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
