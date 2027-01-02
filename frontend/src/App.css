@@ -978,3 +978,124 @@
     width: 190px;
   }
 }
+
+/* Manage Meals */
+
+.manage-meals-page {
+  width: 100%;
+}
+
+.page-header {
+  margin-bottom: 30px;
+}
+
+.page-header h1 {
+  color: var(--primary);
+  font-size: 30px;
+}
+
+.page-header p {
+  color: var(--text-secondary);
+  margin-top: 8px;
+}
+
+.meal-form-card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 28px;
+  margin-bottom: 30px;
+}
+
+.meal-form-card h2,
+.meal-list-section h2 {
+  color: var(--primary);
+  margin-bottom: 22px;
+}
+
+.meal-form-card form {
+  display: grid;
+  gap: 18px;
+}
+
+.meal-form-card .input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.meal-form-card label {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.meal-form-card input,
+.meal-form-card select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 15px;
+  background: white;
+}
+
+.primary-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: var(--secondary);
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.admin-meal-list {
+  display: grid;
+  gap: 15px;
+}
+
+.admin-meal-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 22px;
+}
+
+.admin-meal-card h3 {
+  color: var(--primary);
+  margin: 10px 0;
+}
+
+.admin-meal-card p {
+  color: var(--text-secondary);
+}
+
+.meal-type {
+  color: var(--secondary);
+  font-weight: 600;
+}
+
+.meal-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.meal-actions button {
+  padding: 10px;
+  border: 1px solid var(--border);
+  background: white;
+  border-radius: 8px;
+  cursor: pointer;
+  color: var(--primary);
+}
+
+.meal-actions button:hover {
+  background: var(--background);
+}
