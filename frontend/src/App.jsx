@@ -13,6 +13,7 @@ import StudentLayout from "./layouts/StudentLayout";
 import AdminDashboard from "./pages/AdminDashboard";
 import AdminLayout from "./layouts/AdminLayout";
 import ManageMeals from "./pages/ManageMeals";
+import AdminFeedback from "./pages/AdminFeedback";
 
 import "./App.css";
 
@@ -32,6 +33,10 @@ function App() {
           <Route
             path="meals"
             element={<ManageMeals />}
+          />
+          <Route
+            path="feedback"
+            element={<AdminFeedback />}
           />
 
         </Route>
